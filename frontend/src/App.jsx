@@ -8,7 +8,7 @@ import Analytics from "./components/Analytics";
 import Devices from "./components/Devices";
 import SecurityAlerts from "./components/SecurityAlerts";
 
-const API_URL = "http://localhost:5000";
+const API_URL = "https://netwatch-cp30.onrender.com";
 
 function App() {
   const [packets, setPackets] = useState([]);
