@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { io } from "socket.io-client";
 
-const API_URL = "http://localhost:5000";
+const API_URL = "https://netwatch-backend.onrender.com";
 
 function SecurityAlerts() {
   const [alerts, setAlerts] = useState([]);
